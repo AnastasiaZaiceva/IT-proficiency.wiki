@@ -41,7 +41,7 @@ FROM heroes
 WHERE gender = 'Female Characters'
 ```
 
-**Таблица операторов сравнения для `WHERE`
+**Таблица операторов сравнения для** `WHERE`
 
 | **Оператор** | **Значение** |
 | :---         | :---         |
@@ -67,7 +67,6 @@ WHERE gender = 'Female Character'
                 AND hair IN ('Ginger', 'Red')
 
 Запрос цвета волос, в названии которого есть Blond
-
 SELECT *
 FROM superheroes
 WHERE hair LIKE '%BLOND%'
@@ -153,7 +152,7 @@ GROUP BY user_id
 
 Результаты данных запросов представлены ниже
 
-![GROUP BY](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/GGROUP%20BY%20operator.png)
+![GROUP BY](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/GROUP%20BY%20operator.png)
 
 1.6. `HAVING` – условие для фильтрации групповых результатов (оно применяется после `GROUP BY`).
 
@@ -205,7 +204,7 @@ WHERE gender = 'Male'
 DELETE FROM superheroes
 ```
 
-### Агрегатные функции (указывают на количество)
+**Агрегатные функции** (указывают на количество)
 
 | **Название** | **Описание** |
 | :---         | :---         |
