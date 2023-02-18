@@ -43,6 +43,14 @@ ON column3 = column5
 
 ![JOIN operator](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/JOIN%20operator.png)
 
+Таким образом, запрос будет выглядеть следующим образом:
+
+```SQL
+SELECT name, shopname
+FROM Cats JOIN Shops
+ON shop_id = id
+```
+
 
 
 * – все
