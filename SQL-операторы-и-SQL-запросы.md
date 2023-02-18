@@ -35,8 +35,8 @@ LIMIT 5
 
 ```SQL
 SELECT column1, column2
-FROM table1 JOIN table2
-ON column3 = column5
+FROM table1 
+JOIN table2 ON column3 = column5
 ```
 
 > ✔️ **Пример:** есть 2 таблицы: Cats (с именем кота и id магазина, в котором он продается) и Shops (с id магазина и его названием). Нам необходимо узнать, какие коты в каких магазинах продаются
@@ -47,10 +47,10 @@ ON column3 = column5
 
 ```SQL
 SELECT name, shopname
-FROM Cats JOIN Shops
-ON shop_id = id
+FROM Cats 
+JOIN Shops ON shop_id = id
 ```
 
 
 
-* – все
+* (asterisk) – все
