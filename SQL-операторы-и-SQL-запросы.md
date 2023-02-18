@@ -74,7 +74,7 @@ WHERE hair LIKE '%BLOND%'
 ```
 
 
-1.3. `ORDER BY` – фильтр, который задает, в каком порядке строки будут извлечены из таблицы. Ставится после `FROM`.
+1.3. `ORDER BY` – фильтр, который задает, в каком порядке строки будут извлечены из таблицы. Ставится после `FROM` И `WHERE`.
 
 > ✔️ **Пример**
 
@@ -83,8 +83,30 @@ WHERE hair LIKE '%BLOND%'
 SELECT *
 FROM superheroes
 ORDER BY year
-```
 
+SELECT *
+FROM superheroes
+WHERE gender = 'Female Characters' 
+ORDER BY popularity DESC
+
+Фильтрация с указанием лимита (топ 5 героинь-злодеек)
+SELECT *
+FROM superheroes
+WHERE gender = 'Female Character'
+    AND align = 'Bad Character'
+ORDER BY popularity DESC
+LIMIT 5
+```
+> ❗ **ВАЖНО:** В SQL используется 2 вида сортировки:
+  - ASC (ascending) – сортировка по возрастанию. Применяется **по умолчанию**.
+  - DESC (descending) – сортировка по убыванию.
+
+ ```SQL
+Сортировка по популярности героев
+SELECT *
+FROM superheroes
+ORDER BY popularity DESC
+```
 
 
 
@@ -145,8 +167,59 @@ GROUP BY hair
 HAVING COUNT (*) > 10
 ```
 
+1.7. `INSERT INTO` – вставка новых данных в таблицу БД.
 
+```SQL
+INSERT INTO superheroes (name, popularity, universe)
+VALUES ('Spider Man', 4043, 'Marvel')
+```
 
+1.8. `UPDATE` – изменение данных в таблице БД.
 
-* (asterisk) – все
-операторы COUNT AS
+```SQL
+Изменить в строке 1 имя и вселенную героя
+UPDATE superheroes
+SET name = 'Batman', universe = 'dc'
+WHERE id = 1
+
+Если изменения не в одной строке (например, сокращение названия атрибута)
+UPDATE superheroes
+SET gender = 'Male'
+WHERE gender = 'Male Characters'
+```
+
+> ❗ **ВАЖНО:** при изменении данных ВСЕГДА необходимо указывать id изменяемой строки.
+
+1.8. `DELETE FROM` – удаление данных из таблицы.
+
+```SQL
+Удаление целой строки
+DELETE FROM superheroes
+WHERE id = 2
+
+Удаление целой колонки
+DELETE FROM superheroes
+WHERE gender = 'Male'
+
+Удаление ВСЕХ данных из таблицы
+DELETE FROM superheroes
+```
+
+### Агрегатные функции (указывают на количество)
+
+| **Название** | **Описание** |
+| :---         | :---         |
+| AVG | Среднее значение |
+| COUNT | Количество значений |
+| MAX | Максимальное значение |
+| MIN | Минимальное значение |
+| SUM | Сумма |
+
+> ✔️ **Примеры**
+
+```SQL
+Подсчитать количество супергероев каждого типа (добрый, плохой, исправившийся) и сумму появлений супергероев этого типа
+SELECT align, COUNT (*), SUM (popularity)
+FROM superheroes
+GROUP BY align
+```
