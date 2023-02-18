@@ -36,11 +36,12 @@ LIMIT 5
 ```SQL
 SELECT column1, column2
 FROM table1 JOIN table2
-WHERE column3 = column5
+ON column3 = column5
 ```
 
-> ✔️ **Пример:**есть 2 таблицы: Cats (с именем кота и id магазина, в котором он продается) и Shops (с id магазина и его названием). Нам необходимо узнать, какие коты в каких магазинах продаются
+> ✔️ **Пример:** есть 2 таблицы: Cats (с именем кота и id магазина, в котором он продается) и Shops (с id магазина и его названием). Нам необходимо узнать, какие коты в каких магазинах продаются
 
+![JOIN operator](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/JOIN%20operator.png)
 
 
 
