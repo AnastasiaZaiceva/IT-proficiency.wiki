@@ -72,6 +72,20 @@ FROM superheroes
 WHERE hair LIKE '%BLOND%'
 ```
 
+> 👀 **Специальные примеры с `LIKE`
+
+```SQL
+Выберите названия городов, которые начинаются либо с а, либо с b, либо d
+SELECT *
+FROM customers
+WHERE City LIKE '[a,b,d]%'
+
+Выберите названия городов, которые начинаются с a-f
+SELECT *
+FROM customers
+WHERE City LIKE '[a-f]%'
+``` 
+
 
 1.3. `ORDER BY` – фильтр, который задает, в каком порядке строки будут извлечены из таблицы. Ставится после `FROM` И `WHERE`.
 
@@ -106,9 +120,6 @@ SELECT *
 FROM superheroes
 ORDER BY popularity DESC
 ```
-
-
-
 
 1.4.`JOIN` – оператор, предназначенный для выбора данных из 2 таблиц и включение их в 1 результат.
 
