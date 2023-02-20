@@ -4,7 +4,7 @@
 
 > ❗ **Важно:** не забывай ставить ";" после каждого запроса!
 
-1. **Общие операторы**
+## **Общие операторы**
 
    1.1. `SELECT` и `FROM` – определяет, какие столбцы с данными необходимо отобразить в результатах. При выборе нескольких параметров, они указываются через запятую и пробел. Лучше каждый оператор писать в отдельной строке.
 
@@ -76,21 +76,6 @@ SELECT *
 FROM superheroes
 WHERE hair LIKE '%BLOND%'
 ```
-
-> 👀 **Специальные примеры с `LIKE`
-
-```SQL
-Выберите названия городов, которые начинаются либо с а, либо с b, либо d
-SELECT *
-FROM customers
-WHERE City LIKE '[a,b,d]%'
-
-Выберите названия городов, которые начинаются с a-f
-SELECT *
-FROM customers
-WHERE City LIKE '[a-f]%'
-``` 
-
 
 1.3. `ORDER BY` – фильтр, который задает, в каком порядке строки будут извлечены из таблицы. Ставится после `FROM` И `WHERE`.
 
@@ -187,6 +172,10 @@ HAVING COUNT (*) > 10
 ```SQL
 INSERT INTO superheroes (name, popularity, universe)
 VALUES ('Spider Man', 4043, 'Marvel')
+
+Если нужно вставить новые данные во все колонки
+INSERT INTO superheroes
+VALUES (hey, hey)
 ```
 
 1.8. `UPDATE` – изменение данных в таблице БД.
@@ -195,15 +184,24 @@ VALUES ('Spider Man', 4043, 'Marvel')
 Изменить в строке 1 имя и вселенную героя
 UPDATE superheroes
 SET name = 'Batman', universe = 'dc'
-WHERE id = 1
+WHERE id = 1;
 
 Если изменения не в одной строке (например, сокращение названия атрибута)
 UPDATE superheroes
 SET gender = 'Male'
-WHERE gender = 'Male Characters'
+WHERE gender = 'Male Characters';
+
+Изменить все имена в строках на Juan, где страна – Мексика
+UPDATE customers
+SET CustomerName = 'Juan'
+WHERE Country = 'Mexico';
+
+пример, когда весь столбец CustomerName обновится на Juan
+UPDATE customers
+SET CustomerName = 'Juan'
 ```
 
-> ❗ **ВАЖНО:** при изменении данных ВСЕГДА необходимо указывать id изменяемой строки.
+> ❗ **ВАЖНО:** при изменении данных ВСЕГДА необходимо указывать id изменяемой строки или другую конкретику, используя `WHERE`, иначе обновятся все подходящие записи.
 
 1.8. `DELETE FROM` – удаление данных из таблицы.
 
@@ -211,21 +209,41 @@ WHERE gender = 'Male Characters'
 Удаление целой строки
 DELETE FROM superheroes
 WHERE id = 2
-
-Удаление целой колонки
-DELETE FROM superheroes
-WHERE gender = 'Male'
-
-Удаление ВСЕХ данных из таблицы
-DELETE FROM superheroes
 ```
 
-**Агрегатные функции** (указывают на количество)
+> ❗ **Важно:** чтобы удалить конкретную колонку в таблице, используется следующий синтаксис:
+
+```SQL
+ALTER tableName
+DROP COLUMN ColumnName
+```
+
+1.9. `DROP` – используется, чтобы удалить всю БД или всю таблицу, **включая** ее архитектуру.
+
+> ✔️ **Пример**
+
+```SQL
+Удалить всю БД
+DROP dbName
+
+Удалить всю таблицу
+DROP tableName
+```
+
+1.9. `TRUNCATE TABLE` – используется для удаления всех данных таблицы, **не включая архитектуру** (т.е. названия колонок, их количество и т.д. останутся).
+
+> ✔️ **Пример**
+
+```SQL
+TRUNCATE TABLE tableName
+```
+
+## **Агрегатные функции** (указывают на количество)
 
 | **Название** | **Описание** |
 | :---         | :---         |
 | AVG | Среднее значение |
-| COUNT | Количество значений |
+| COUNT | Количество строк, которое удовлетворяет критерию |
 | MAX | Максимальное значение |
 | MIN | Минимальное значение |
 | SUM | Сумма |
@@ -233,8 +251,47 @@ DELETE FROM superheroes
 > ✔️ **Примеры**
 
 ```SQL
+Вернуть цену самого дешевого продукта
+SELECT MIN (price) AS SmallestPrice
+FROM products
+
 Подсчитать количество супергероев каждого типа (добрый, плохой, исправившийся) и сумму появлений супергероев этого типа
 SELECT align, COUNT (*), SUM (popularity)
 FROM superheroes
 GROUP BY align
+
+Вернуть количество продуктов
+SELECT COUNT(ProductID)
+FROM products
+
+Вернуть среднюю цену продуктов
+SELECT AVG(price)
+FROM products
 ```
+
+> ❗ **Важно:**пустые значения (NULL) не учитываются при подсчетах.
+
+## **Значения NULL**
+
+> Поле со значением NULL – это поле, в котором нет значения. Оно отличается от 0 тем, что при заполнении таблицы остается пустым (незаполненным).
+
+Для этого значения используется особый синтаксис: `IS NULL` или `IS NOT NULL`.
+> ✔️ **Пример**
+
+```SQL
+Выбрать список покупателей, у который поле Address пустое
+SELECT CustomerName, ContactName, Address
+FROM customers
+WHERE Address IS NULL
+
+Выбрать список покупателей, у который поле Address заполнено
+SELECT CustomerName, ContactName, Address
+FROM customers
+WHERE Address IS NOT NULL
+```
+
+##**Регулярные выражения (reqular expressions)**
+
+
+
+
