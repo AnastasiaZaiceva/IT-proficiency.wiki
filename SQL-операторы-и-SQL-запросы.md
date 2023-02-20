@@ -34,7 +34,7 @@ SELECT DISTINCT Profession
 FROM sitizens
 LIMIT 5
 ```
-![statement example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/SELECT%20DISTINCT...FROM...LIMIT%20query.png)
+![statement example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/SELECT%20DISTINCT...FROM...LIMIT%20statement.png)
 
 1.2. `WHERE` – оператор, который фильтрует только те данные, которые удовлетворяют установленному выше условию. Ставится после `FROM`. 
 
