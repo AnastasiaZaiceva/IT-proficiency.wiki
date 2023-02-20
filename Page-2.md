@@ -110,7 +110,6 @@ SELECT *
 FROM superheroes
 ORDER BY popularity DESC
 ```
-
 4.`JOIN` – оператор, предназначенный для выбора данных из 2 таблиц и включение их в 1 результат.
 
 ```SQL
