@@ -369,7 +369,7 @@ SELECT UserName + ', ' + PhoneNumber + ', ' + Contry + ', ' + Gender
 FROM customers
 ```
 
-## **Alias**
+## **Aliases**
 
 Элиас (псевдоним) – временное переназывание существующей строки только в рамках данного запроса.
 
