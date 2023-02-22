@@ -33,7 +33,7 @@ FROM users;
 ```SQL
 SELECT DISTINCT Profession
 FROM sitizens
-LIMIT 5
+LIMIT 5;
 ```
 ![statement example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/SELECT%20DISTINCT...FROM...LIMIT%20statement.png)
 
@@ -44,7 +44,7 @@ LIMIT 5
 ```SQL
 SELECT *
 FROM heroes
-WHERE gender = 'Female Characters'
+WHERE gender = 'Female Characters';
 ```
 
 **Таблица операторов сравнения для** `WHERE`
@@ -65,22 +65,22 @@ WHERE gender = 'Female Characters'
 ```SQL                                                
 SELECT *                                                 
 FROM superheroes                                       
-WHERE year BETWEEN 2000 AND 2020
+WHERE year BETWEEN 2000 AND 2020;
 
 SELECT FirstName
 FROM superheroes
 WHERE gender = 'Female Character' 
-                AND hair IN ('Ginger', 'Red')
+                AND hair IN ('Ginger', 'Red');
 
 Запрос цвета волос, в названии которого есть Blond
 SELECT *
 FROM superheroes
-WHERE hair LIKE '%BLOND%'
+WHERE hair LIKE '%BLOND%';
 
 Запрос покупателей проживающих либо в Германии, либо во Франции, либо в Швеции
 SELECT *
 FROM customers
-WHERE Country IN ('Germany', 'France', 'Sweden')
+WHERE Country IN ('Germany', 'France', 'Sweden');
 ```
 
 3. `ORDER BY` – фильтр, который задает, в каком порядке строки будут извлечены из таблицы. Ставится после `FROM` И `WHERE`.
@@ -91,12 +91,12 @@ WHERE Country IN ('Germany', 'France', 'Sweden')
 Фильтрация данных по столбцу year (от раннего к позднему)
 SELECT *
 FROM superheroes
-ORDER BY year
+ORDER BY year;
 
 SELECT *
 FROM superheroes
 WHERE gender = 'Female Characters' 
-ORDER BY popularity DESC
+ORDER BY popularity DESC;
 
 Фильтрация с указанием лимита (топ 5 героинь-злодеек)
 SELECT *
@@ -104,7 +104,7 @@ FROM superheroes
 WHERE gender = 'Female Character'
     AND align = 'Bad Character'
 ORDER BY popularity DESC
-LIMIT 5
+LIMIT 5;
 ```
 > ❗ **ВАЖНО:** В SQL используется 2 вида сортировки:
   - ASC (ascending) – сортировка по возрастанию. Применяется **по умолчанию**.
@@ -114,14 +114,14 @@ LIMIT 5
 Сортировка по популярности героев
 SELECT *
 FROM superheroes
-ORDER BY popularity DESC
+ORDER BY popularity DESC;
 ```
 4.`JOIN` – оператор, предназначенный для выбора данных из 2 таблиц и включение их в 1 результат.
 
 ```SQL
 SELECT column1, column2
 FROM table1 
-JOIN table2 ON column3 = column5
+JOIN table2 ON column3 = column5;
 ```
 
 > ✔️ **Пример:** есть 2 таблицы: Cats (с именем кота и id магазина, в котором он продается) и Shops (с id магазина и его названием). Нам необходимо узнать, какие коты в каких магазинах продаются
@@ -133,7 +133,7 @@ JOIN table2 ON column3 = column5
 ```SQL
 SELECT name, shopname
 FROM Cats 
-JOIN Shops ON shop_id = id
+JOIN Shops ON shop_id = id;
 ```
 
 Бывают случаи, когда для значений из первой таблицы не находится пары из второй, и наоборот. В таких случаях используются следующие виды JOIN`а
@@ -149,11 +149,11 @@ JOIN Shops ON shop_id = id
 ```SQL
 SELECT author, COUNT (*) AS InUse  
 FROM BookInUse
-GROUP BY author
+GROUP BY author;
 
 SELECT user_id, COUNT (*) AS InUse
 FROM BookInUse
-GROUP BY user_id
+GROUP BY user_id;
 ```
 
 Результаты данных запросов представлены ниже
@@ -169,18 +169,18 @@ SELECT hair
 COUNT (*) FROM superheroes
 WHERE gender='Female Characters'
 GROUP BY hair
-HAVING COUNT (*) > 10
+HAVING COUNT (*) > 10;
 ```
 
 7. `INSERT INTO` – вставка новых данных в таблицу БД.
 
 ```SQL
 INSERT INTO superheroes (name, popularity, universe)
-VALUES ('Spider Man', 4043, 'Marvel')
+VALUES ('Spider Man', 4043, 'Marvel');
 
 Если нужно вставить новые данные во все колонки
 INSERT INTO superheroes
-VALUES (hey, hey)
+VALUES (hey, hey);
 ```
 
 8. `UPDATE` – изменение данных в таблице БД.
@@ -203,7 +203,7 @@ WHERE Country = 'Mexico';
 
 пример, когда весь столбец CustomerName обновится на Juan
 UPDATE customers
-SET CustomerName = 'Juan'
+SET CustomerName = 'Juan';
 ```
 
 > ❗ **ВАЖНО:** при изменении данных ВСЕГДА необходимо указывать id изменяемой строки или другую конкретику, используя `WHERE`, иначе обновятся все подходящие записи.
@@ -213,14 +213,14 @@ SET CustomerName = 'Juan'
 ```SQL
 Удаление целой строки
 DELETE FROM superheroes
-WHERE id = 2
+WHERE id = 2;
 ```
 
 > ❗ **ВАЖНО:** чтобы удалить конкретную колонку в таблице, используется следующий синтаксис:
 
 ```SQL
 ALTER tableName
-DROP COLUMN ColumnName
+DROP COLUMN ColumnName;
 ```
 
 10. `DROP` – используется, чтобы удалить всю БД или всю таблицу, **включая** ее архитектуру.
@@ -229,10 +229,10 @@ DROP COLUMN ColumnName
 
 ```SQL
 Удалить всю БД
-DROP dbName
+DROP DATABASE dbName;
 
 Удалить всю таблицу
-DROP tableName
+DROP TABLE tableName;
 ```
 
 11. `TRUNCATE TABLE` – используется для удаления всех данных таблицы, **не включая архитектуру** (т.е. названия колонок, их количество и т.д. останутся).
