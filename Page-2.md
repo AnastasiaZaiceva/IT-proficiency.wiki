@@ -267,7 +267,7 @@ FROM Customers
 UNION ALL
 Select City
 From suppliers
-GROUP BY city
+GROUP BY city;
 ``` 
 
 13. `EXIST` – оператор, который проверяет, существует ли данный запрос (используется как подзапрос).
@@ -277,8 +277,8 @@ GROUP BY city
 ```SQL
 Возвращает true и список поставщиков, у которых цена больше 20. 
 SELECT SupplierName
-FRON suppliers
-WHERE EXIST (SELECT ProductName FROM products WHERE products.SupplierID = suppliers.Supplier.ID AND Price > 20). 
+FROM suppliers
+WHERE EXIST (SELECT ProductName FROM products WHERE products.SupplierID = suppliers.Supplier.ID AND Price > 20); 
 ```
 
 14. `SELECT INTO` – оператор, позволяющий копировать данные из одной таблицы в НОВУЮ.
@@ -302,7 +302,7 @@ FROM customers;
 SELECT customers.CustomerName, orders.OrderID
 INTO customerOrderBackup2021
 FROM customers
-LEFT JOIN orders ON customers.CustomerID = orders.CustomerID
+LEFT JOIN orders ON customers.CustomerID = orders.CustomerID;
 ```
 
 > ✍️ `SELECT INTO` также может использоваться для создания новой таблицы с архитектурой уже имеющейся.
@@ -326,7 +326,7 @@ WHERE 1 = 0;
 Скопировать данные из таблицы suppliers в customers (незаполненные колонки в принимающей таблицу будут иметь NULL).
 INSERT INTO customers (CustomerName, Phone)
 SELECT SupplierName, Phone 
-FROM suppliers
+FROM suppliers;
 ```
 
 16. `CASE` – набор определенных условий, по порядку которых проходится запрос. Как только первое из условий выполняется ( = true), запрос перестает выполняться.
@@ -408,6 +408,7 @@ RENAME COLUMN CustomerName to Customer;
 ALTER TABLE customer
 ALTER / MODIFY COLUMN DateOfBirth date;
 ```
+
 
 ## **Ограничения** (Constraints)
 
