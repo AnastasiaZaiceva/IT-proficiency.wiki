@@ -391,8 +391,7 @@ CREATE TABLE customers (
 
 > ✔️ **Пример**
 
-``SQL
-
+```SQL
 Добавить колонку Email в таблицу customers
 ALTER TABLE customers
 ADD Email varchar(255);
