@@ -240,7 +240,7 @@ DROP TABLE tableName;
 > ✔️ **Пример**
 
 ```SQL
-TRUNCATE TABLE tableName
+TRUNCATE TABLE tableName;
 ```
 
 12. `UNION` – объединяет выбранные данные из двух таблиц в одну колонку.
@@ -254,7 +254,7 @@ FROM customers
 UNION
 SELECT City
 FROM suppliers
-ORDER BY city
+ORDER BY city;
 ```
 
 > ❗ **ВАЖНО:** для `UNION` не нужно добавлять `DISTINCT`, так как он сам возвращает уникальные значения по дефолту. Для того, чтобы возвратить даже повторяющиеся значения, необходимо использовать `UNION ALL`.
