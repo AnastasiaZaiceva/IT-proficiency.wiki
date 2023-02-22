@@ -432,8 +432,7 @@ ALTER / MODIFY COLUMN DateOfBirth date;
 CREATE TABLE customers (
    CustomerName varchar(255) NOT NULL
    Country varchar(255) NOT NUL;
-
-Пример с 
+```
  
 ## **Хранимые процедуры** (Stored procedures)
 
@@ -452,8 +451,6 @@ GO;
 Далее, чтобы использовать эту процедуру, необходимо написать следующий запрос
 EXEC SelectAllCustomers;
 ```
-
-
 
 ## **Агрегатные функции** (указывают на количество)
 
@@ -568,12 +565,4 @@ SELECT Address + ', ' + PostalCode + ', ' + Country + ', ' + City AS Address
 FROM customers
 ```
 
-
-
 > ❗ **ВАЖНО:** если необходимо использовать пробел в названии элиаса, его нужно поместить в квадратные скобки.
-
-
-
-
-
-
