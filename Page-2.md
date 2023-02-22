@@ -270,6 +270,63 @@ From suppliers
 GROUP BY city
 ``` 
 
+13. `EXIST` – оператор, который проверяет, существует ли данный запрос (используется как подзапрос).
+
+> ✔️ **Пример**
+
+```SQL
+Возвращает true и список поставщиков, у которых цена больше 20. 
+SELECT SupplierName
+FRON suppliers
+WHERE EXIST (SELECT ProductName FROM products WHERE products.SupplierID = suppliers.Supplier.ID AND Price > 20). 
+```
+
+14. `SELECT INTO` – оператор, позволяющий копировать данные из одной таблицы в НОВУЮ.
+
+> ❗ **ВАЖНО:** названия колонок в новой таблице будут такие же, как в старой. Чтобы изменить их для новой колонки, необходимо использовать `AS`.
+
+> ✔️ **Пример**
+
+```SQL
+SELECT ContactName, ContactPhone AS Phone
+INTO customersLocal
+FROM customers
+WHERE Country = 'Germany';
+
+Добавочный оператор IN используется для копирования таблицы в другую БД
+SELECT *
+INTO customersLocal IN 'BackupDB'
+FROM customers;
+
+Скопировать данные из двух таблиц в новую одну
+SELECT customers.CustomerName, orders.OrderID
+INTO customerOrderBackup2021
+FROM customers
+LEFT JOIN orders ON customers.CustomerID = orders.CustomerID
+```
+
+> ✍️ `SELECT INTO` также может использоваться для создания новой таблицы с архитектурой уже имеющейся.
+
+> ✔️ **Пример**
+
+```SQL
+SELECT *
+INTO customersLocal
+FROM customers
+WHERE 1 = 0;
+```
+
+15. `INSERT INTO SELECT` – оператор, позволяющий копировать данные из одной таблицы в другую, УЖЕ существующую.
+
+> ❗ **ВАЖНО:** типы данных в обеих таблицах должны совпадать.
+
+> ❗ **ВАЖНО:** существующие данные в принимающей таблице не изменяются.
+
+```SQL
+Скопировать данные из таблицы suppliers в customers (незаполненные колонки в принимающей таблицу будут иметь NULL).
+INSERT INTO customers (CustomerName, Phone)
+SELECT SupplierName, Phone 
+FROM suppliers
 
 
 ## **Агрегатные функции** (указывают на количество)
