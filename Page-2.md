@@ -327,6 +327,132 @@ WHERE 1 = 0;
 INSERT INTO customers (CustomerName, Phone)
 SELECT SupplierName, Phone 
 FROM suppliers
+```
+
+16. `CASE` – набор определенных условий, по порядку которых проходится запрос. Как только первое из условий выполняется ( = true), запрос перестает выполняться.
+
+> ✔️ **Пример**
+
+```SQL
+Сортировка клиентов по городу (если город не указан, тогда – по стране)
+SELECT CustomerName, City, Country
+FROM customers
+ORDER BY
+(CASE 
+    WHEN City IS NULL THEN Country
+    ELSE City
+END);
+
+Выбрать из таблицы 2 столбца и в 3 записать результаты из CASE
+SELECT OrderID, Quantity,
+CASE
+   WHEN Quantity > 30, THEN 'The quantity is greater than 30'
+   WHEN Quantity = 30, THEN 'The quantity is 30'
+   ELSE 'The quantity is under 30'
+END AS QuantityText
+FROM orderDetails;
+```  
+Результат последнего запроса отражен в таблице ниже
+
+![CASE operator example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/CASE%20operator%20example.png)
+
+17. `CREATE DATABASE` – оператор, который создает новую БД.
+
+> ✔️ **Пример**
+
+```SQL
+CREATE DATABASE customers;
+```
+
+18. `CREATE TABLE` – оператор, который создает новую таблицу.
+
+Синтаксис запроса выглядит следующим образом
+
+```SQL
+CREATE TABLE tableName (
+  column1 datatype,
+  column2 datatype,
+  column3 datatype,
+  ...
+);
+```
+
+> ✔️ **Пример**
+
+```SQL
+CREATE TABLE customers (
+  CustomerName varchar(255),
+  City varchar(255),
+  Country varchar(255)
+);
+```
+
+19. `ALTER TABLE` – используется для добавления, удаления или изменения колонок в таблице.
+
+> ✔️ **Пример**
+
+``SQL
+Добавить колонку Email в таблицу customers
+ALTER TABLE customers
+ADD Email varchar(255);
+
+Удалить колонку Email из таблицы customers
+ALTER TABLE customers
+DROP COLUMN Email;
+
+Переименовать колонку
+ALTER TABLE customers
+RENAME COLUMN CustomerName to Customer;
+
+Изменить тип данных колонки
+ALTER TABLE customer
+ALTER / MODIFY COLUMN DateOfBirth date;
+```
+
+## **Ограничения** (Constraints)
+
+> *Constraints* – ограничения, которые применяются к типам данных. Они могут быть как на уровне колонки, так и на уровне всей таблицы.
+
+Ниже приведен список наиболее распространенных constaints в SQL
+
+| **Название** | **Описание** |
+| :---         | :---         |
+| *NOT NULL* | Данная колонка не может иметь значение NULL |
+| *UNIQUE* | Все значения в колонке должны быть разными и не повторяться |
+| *PRIMARY KEY* | Определяет, что все значения в столбце должны быть не пустыми и не повторяться. Может использоваться ТОЛЬКО для **одной** колонки во всей таблице |
+| *FOREIGN KEY* | Предотвращает действия, которые могут разрушить ссылки между таблицами |
+| *CHECK* | определяет, что значения в колонке удовлетворяют определенным условиям |
+| *DEFAULT* | Устанавливает дефолтное значение в колонке в случае, если никакое значение не указано |
+| *CREATE INDEX* | Создает индекс |
+
+> ✔️ **Примеры**
+
+```SQL
+Пример с NOT NULL
+CREATE TABLE customers (
+   CustomerName varchar(255) NOT NULL
+   Country varchar(255) NOT NUL;
+
+Пример с 
+ 
+## **Хранимые процедуры** (Stored procedures)
+
+**Хранимые процедуры** нужны в случаях, когда какой-то запрос необходимо выполнять часто. И в этом случае, его можно не переписывать каждый раз в несколько строк, а запросить всего одной строкой.
+
+> ✔️ **Пример**
+
+```SQL
+Нужно часто запрашивать всех покупателей из определенной базы. Для этого создается следующая хранимая процедура
+CREATE PROCEDURE SelectAllCustomers
+AS
+SELECT *
+FROM customers
+GO;
+
+Далее, чтобы использовать эту процедуру, необходимо написать следующий запрос
+EXEC SelectAllCustomers;
+```
+
 
 
 ## **Агрегатные функции** (указывают на количество)
