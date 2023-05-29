@@ -1,8 +1,8 @@
-# Базы данных
+# Databases
 
-**База данных** –– это упорядоченная система хранения, поиска и анализа данных.
+**Database** –– structured set of data saving, searching, and analyzing.
 
-**СУБД** –– это система управления базами данных (например, *MySQL*, *PostgreSQL*).
+**Database management system (DBMS)** –– computerized data managing system (e.g., *MySQL*, *PostgreSQL*).
 
 ![Database types](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Database%20types.png)
 
