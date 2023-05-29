@@ -23,8 +23,8 @@ The complete request path is the following: *User* (me) —> *Client* (a search 
    - *Primary key* — uniquely identifies the rows of data in a table (e.g., "CustomerID" column). Can be the only one in the table and can't be NULL.
    - *Candidate key* — another unique value which can potentially be an identificator (e.g., the *Phone* attirbute if it's required). 
    - *Foreign key* — column/multiple columns which refer to the primary key of another table (e.g., in the *A* table, the *CustomerID* column is its primary key, whereas in the *B* table the key is *ShopID*. There is the "CustomerID" column in the second table referring to the *A* table).    
-Below the basic concepts of relational DB are shown
 
+Below the basic concepts of relational DB are shown
 ![Main components](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Table%20structure%20example.png)
 
 ```
