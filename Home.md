@@ -6,12 +6,12 @@
 
 ![Database types](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Database%20types.png)
 
-## Реляционные базы данных
-В них данные хранятся в виде таблиц, которые разложены на столбцы и строки. Данные в такой базе связаны определенными отношениями.
+## Relational database
+Here, information is stored in tables, which consist of columns and rows. Data points are related to one another in such databases. 
 
-> ✔️ **Пример:** В базе данных по пиццериям города можно провести анализ и узнать, какие пиццерии готовят Маргариту и доставляют заказы бесплатно.
+> ✔️ **Example:** You can analyze a database on your local pizza restaurants to find out restautants which offer Margarita and provide free delivery. 
 
-Полный путь запроса выглядит следующим образом: *Пользователь* (я) —> *Клиент* (окно, в которое пользователь вбивает запрос; например, строка поиска в Google) —> *Запрос* —> *СУБД* —> *БД* —> *Таблица*.
+The complete request path is the following: *User* (me) —> *Client* (a search bar for a request to put in; e.g., Google search bar) —> *Query* —> *DBMS* —> *DB* —> *Table*.
 
 **Основные понятия реляционной БД**:
 1. *Отношение* — сама таблица, которая состоит из столбцов и строк.
