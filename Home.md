@@ -28,11 +28,12 @@ Below the basic concepts of relational DB are shown
 ![Main components](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Table%20structure%20example.png)
 
 ```
- SQL (Structured Query Language) — язык запросов для получения необходимой информации из базы данных.
+ SQL (Structured Query Language) — query language that is used to get the required inmormation from a database. 
 ```
 
-**SQL-операторы** — слова/символы, которые используются для выполнения конкретных операций с данными в БД. (Например, чтобы выбрать только пиццы с пармезаном, нужно использовать оператор `SELECT`).
+**SQL-operators** ЭТО ДРУГОЕ ПОГУГЛИТЬ!!!!— слова/символы, которые используются для выполнения конкретных операций с данными в БД. (Например, чтобы выбрать только пиццы с пармезаном, нужно использовать оператор `SELECT`).
 ### SQL-операторы
+**SQL commands** 
 1. **DDL** (Data Definition Language) — работают с целыми таблицами.
    - `CREATE` — создать таблицу
    - `ALTER` — изменить таблицу
