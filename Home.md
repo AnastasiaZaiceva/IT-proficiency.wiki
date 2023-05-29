@@ -14,17 +14,16 @@ Here, information is stored in tables, which consist of columns and rows. Data p
 The complete request path is the following: *User* (me) —> *Client* (a search bar for a request to put in; e.g., Google search bar) —> *Query* —> *DBMS* —> *DB* —> *Table*.
 
 **Basic concepts of relational database**:
-1. *Relation* — сама таблица, которая состоит из столбцов и строк.
-2. *Attribute* — столбец, который содержит один конкретный параметр.
-3. *Домен* — допустимые значения для каждого атрибута. (Например, в "Названии" может быть только набор букв без цифр).
-4. *Кортеж* — строка с порядковым номером, в которой содержится информация об одном объекте.
-5. *Значение* — элемент, который находится на пересечении столбцов и строк.
-6. *Ключ* — связывает таблицу между собой. (Например, столбец "ID").
-   - *Первичный ключ* (primary key) — индекс/артикул.
-   - *Потенциальный ключ* (candidate key) — другое уникальное значение, которое может быть идентификатором. (Например, атрибут *Phone* в таблице, если он является обязательным)ю
-   - *Внешний, вторичный ключ* (foreign key) — столбец/несколько столбцов, которые ссылаются на первичный ключ другой таблицы. (Например, в таблице **А** первичным ключом является *Размер*, а в таблице **В** — *Цвет*. В таблице **В** есть колонка *Размер*, ссылающаяся на таблицу **А**).
-
-Ниже представлен пример основных компонентов реляционной БД
+1. *Relation* — table itself; cotsists of columns and rows. 
+2. *Attribute* — column containing one certain parameter. 
+3. *Domain* — permitted range of values for an attribute (e.g., "Name" can only contain letters with no numbers). 
+4. *Tuple* / row — single row in a database that contains a single record for an entity. 
+5. *Value* — content that fills a space at the intersection of columns and rows.  
+6. *Key* — unique identification for all rows in a table (e.g., "ID" column).
+   - *Primary key* — uniquely identifies the rows of data in a table (e.g., "CustomerID" column). Can be the only one in the table and can't be NULL.
+   - *Candidate key* — another unique value which can potentially be an identificator (e.g., the *Phone* attirbute if it's required). 
+   - *Foreign key* — column/multiple columns which refer to the primary key of another table (e.g., in the *A* table, the *CustomerID* column is its primary key, whereas in the *B* table the key is *ShopID*. There is the "CustomerID" column in the second table referring to the *A* table).    
+Below the basic concepts of relational DB are shown
 
 ![Main components](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Table%20structure%20example.png)
 
