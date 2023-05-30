@@ -59,21 +59,21 @@ Command examples:
   - `ROLLBACK TRANSACTION` — to rollback a transaction. 
   - `SAVE TRANSACTION` — intermediate savepoint within a ransaction to which a current transaction can be rolled back. 
 
-Подробнее SQL-операторы и SQL запросы описаны в [этой статье](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/Page-2#sql-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B-statements).
+See more about SQL operator and statements [in this article](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/Page-2#sql-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B-statements).
 
-🔒 **Надежность и безопасность**
+🔒 **Safety and reliability**
 
-SQL БД сама следит за надежностью и безопасностью работ. Если всё-таки что-то случается, то всегда можно вернуться на шаг назад и восстановить данные без потерь (но скорость работы будет низкой). 
+SQL Database ensures operating safety and reliability itself. If something bad happens, you can always rollback to a particular point and restore the data without any data loss (in this case, opreation speed will be low).  
 
-👍 **Применение**
+👍 **Usage**
 
-SQL БД применяются в случаях, когда надежность и безопасность важнее скорости, а именно:
- - записи о пациентах
- - перемещение товаров со склада
- - школьные оценки
+SQL Database is used when safety and reliability are prioritized over high-speed performance. For example: 
+ - patient records 
+ - tracking goods route leaving the warehouse
+ - school grades
 
-**Наиболее распространенные СУБД**
-| **Название** | **Описание** |
+**The most common DBMS**
+| **Name** | **Description** |
 |--------------|--------------|
 |PostgreSQL| Объектно-ориентированная система. Каждый объект может иметь свои характеристики и взаимодействовать с другими объектами —> обработка более сложных структур данных и выполнение более сложных процедур. |
 | MySQL | Работа с сайтами и WEB-приложениями (сайты с возможность регистрации пользователей, CRM, планировщики, чаты, форумы). Считается одним из самых безопасных и высокоскоростных решений на рынке. |
