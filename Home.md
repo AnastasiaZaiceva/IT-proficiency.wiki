@@ -34,30 +34,30 @@ Below the basic concepts of relational DB are shown
 **SQL-operators** ЭТО ДРУГОЕ ПОГУГЛИТЬ!!!!— слова/символы, которые используются для выполнения конкретных операций с данными в БД. (Например, чтобы выбрать только пиццы с пармезаном, нужно использовать оператор `SELECT`).
 ### SQL-операторы
 **SQL commands** 
-1. **DDL** (Data Definition Language) — работают с целыми таблицами.
-   - `CREATE` — создать таблицу
-   - `ALTER` — изменить таблицу
-   - `DROP` — удалить таблицу.
-2. **DML** (Data Manipulation Language) — работают с содержимыми таблицы (строками, атрибутами, значениями). *Например*, удалить данные уволившегося сотрудника. 
-   - `SELECT` — выбор данных, удовлетворяющих условию
-   - `INSERT` — добавление новых данных
-   - `UPDATE` — изменение существующих данных
-   - `DELETE` — удаление данных
-3. **DCL** (Data Control Language) — предоставление/запрет доступа к данным для разных пользователей. *Например*, открыть доступ к БД новому сотруднику; отозвать доступ сотрудника, ушедшего в другой отдел.
-   - `GRANT` — предоставление доступа к таблице
-   - `REVOKE` — отзыв ранее выданного доступа к таблице
-   - `DENY` — запрет доступа к таблице. *Приоритетнее, чем `GRANT`
-4. **TCL** (Transaction Control Language) — управляет транзакциями.
-> *Транзакция* — набор команд, выполняющихся поочередно. 
-Если все команды выполнены, транзакция считается успешной. Если где-то произошла ошибка, транзакция откатывается назад, отменяя все ранее выполненные команды.
+1. **DDL** (Data Definition Language) — works with whole tables. 
+   - `CREATE` — to create a table. 
+   - `ALTER` — to change a table. 
+   - `DROP` — to delete a table. 
+2. **DML** (Data Manipulation Language) — works with tables content (rows, attributes, values). *For example*, to delete a quit employee information. 
+   - `SELECT` — to select data matching a condition. 
+   - `INSERT` — to add new data. 
+   - `UPDATE` — to update existing data.
+   - `DELETE` — to delete data. 
+3. **DCL** (Data Control Language) — controls user access to data (provides/restricts the access). *For example*, share the access to the database with a newly-hired employee; revoke access to the database for an employee moved to another department. 
+   - `GRANT` — to provide access to a database. 
+   - `REVOKE` — to revoke already granted access to a database. 
+   - `DENY` — to deny access to a database. *Has a higher priority than `GRANT`
+4. **TCL** (Transaction Control Language) — manages/controls transactions. 
+> *Transaction* — sequence of multiple operations performed one by one. 
+As soon as all operations have been completed, the transaction is considered to be completed successfully. If an error occurs at any stage, a transaction is rolled back and all thr previously completed orderations are cancelled.  
 
-> ✔️ **Пример:** оплата он-лайн. Банк просит ввести имя и сумму —> подтвердить операцию —> ввести одноразовый код. На каждом этапе, оплату можно отменить, и транзакция откатится назад.
+> ✔️ **Example:** online payment. Bank asks you to enter your name and the amount of money —> to confirm the operation —> to enter 3DS code. You can cancel the transaction at any stage, and transaction will be rolled back. 
 
-Примеры запросов:
-  - `BEGIN TRANSACTION` — начало транзакции
-  - `COMMIT TRANSACTION` — изменение команд внутри транзакции
-  - `ROLLBACK TRANSACTION` — откат транзакции
-  - `SAVE TRANSACTION` — промежуточная точка сохранения внутри транзакции.
+Command examples:
+  - `BEGIN TRANSACTION` — to start a transaction.
+  - `COMMIT TRANSACTION` — to change operations within a transaction (go to the next operation).
+  - `ROLLBACK TRANSACTION` — to rollback a transaction. 
+  - `SAVE TRANSACTION` — intermediate savepoint within a ransaction to which a current transaction can be rolled back. 
 
 Подробнее SQL-операторы и SQL запросы описаны в [этой статье](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/SQL-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-SQL-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B).
 
