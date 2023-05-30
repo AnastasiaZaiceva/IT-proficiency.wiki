@@ -75,13 +75,13 @@ SQL Database is used when safety and reliability are prioritized over high-speed
 **The most common DBMS**
 | **Name** | **Description** |
 |--------------|--------------|
-|PostgreSQL| Объектно-ориентированная система. Каждый объект может иметь свои характеристики и взаимодействовать с другими объектами —> обработка более сложных структур данных и выполнение более сложных процедур. |
-| MySQL | Работа с сайтами и WEB-приложениями (сайты с возможность регистрации пользователей, CRM, планировщики, чаты, форумы). Считается одним из самых безопасных и высокоскоростных решений на рынке. |
-| SQLite | Облегченная версия СУБД. Нет возможности делиться правами доступа, **но** быстрая и мощная. Подходит для обработки запросов на сайтах с низким и средним трафиком, однопользовательских приложений и игр. База состоит из 1 файла —> легко переносить. |
-| Oracle | Используется в крупных коммерческих проектах (ВТБ, МТС, Теле2). Кросс-платформенная система (для iOS, Windows, Linux). |
-| Google Cloud Spanner | Изначально разрабатывался Google для своих сервисов, но потом стал общедоступным. Совмещает в себе преимущества реляционного и нереляционного типов. |  
+|PostgreSQL| Object-relational database system. Each object here can have its own characteristics and cooperate with other objects —> ability to process more complex sturctures and permorm more complicated procedures. |
+| MySQL | Works with websites and web applications (websites having the sign up option, CRM, planners, chats, forums, etc.). Considered to be one of the most secure and high-speed solution on the market today. |
+| SQLite | Lite DBMS option. Can't share access rights, **but** fast and powerful SQL-compatible. Good for transactions processing on low- and average traffic websites, single-user apps and games. The database consists of 1 file —> easy to send to another location. |
+| Oracle | Used by enterprise-sized companies (banks, mobile service providers). Cross-platform system (for iOS, Windows, Linux). |
+| Google Cloud Spanner | Initially developed by Google for its own services, but became open to public afterwards. Combines advantages of both relational and non-relational types. |  
 
-## Нереляционные базы данных
+## Non-relational databases
 
 **NoSQL** — общее название для нереляционных БД.
 
