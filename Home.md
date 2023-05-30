@@ -59,7 +59,7 @@ Command examples:
   - `ROLLBACK TRANSACTION` — to rollback a transaction. 
   - `SAVE TRANSACTION` — intermediate savepoint within a ransaction to which a current transaction can be rolled back. 
 
-Подробнее SQL-операторы и SQL запросы описаны в [этой статье](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/SQL-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-SQL-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B).
+Подробнее SQL-операторы и SQL запросы описаны в [этой статье](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/Page-2#sql-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B-statements).
 
 🔒 **Надежность и безопасность**
 
