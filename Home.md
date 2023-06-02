@@ -153,11 +153,11 @@ Here, data types relevant for the PostrgeSQL DBMSВ are described.
 | *real* | variable precision digitsin the range from 1E-37 to 1E+37 |
 | *double precision* | variable precision digitsin the range from 1E-307 to 1E+308 |
 
-**Типы для работы с денежными единицами**
+**Monetary data types**
 
 | **Название** | **Описание** |
 | :---         | :---         |
-| *money* | значения в диапазоне от -92233720368547758.08 до 92233720368547758.07 |
+| *money* | currency amount from -92233720368547758.08 to 92233720368547758.07 |
 
 **Символьные типы**
 
