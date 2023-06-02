@@ -83,23 +83,23 @@ SQL Database is used when safety and reliability are prioritized over high-speed
 
 ## Non-relational databases
 
-**NoSQL** — общее название для нереляционных БД.
+**NoSQL** — common name for non-relational databases. 
 
-> ❗ **Важно:** Нереляционные БД не поддерживают SQL запросы. У каждой NoSQL БД своя методика обработки данных; общего стандарта нет.
+> ❗ **Important:** Non-relational DBs don't support SQL queries. Every NoSQL DB has its own ways of data processing; there is no common way to do it for all NoSQL DBs.
 
-В NoSQL-базах может не быть таблиц, вместо них — свои модели данных, каждая из которых подходит под конкретный тип задачи (универсальной модели нет).
+There may not be tables in NoSQL DBs, instead — their own data models, each of them is suitable for a certain purpose (universal model doesn't exist).
 
-**Наиболее распространенные модели**:
-1. *Ключ — значение*. У каждой записи есть название поля и его значение.
+**The most common models**:
+1. *Key — value*. Each record has the field name and its value. 
 
-✔️ **Пример**
+✔️ **Example**
 ```
-name: 'Миша'city: 'Москва'date: '02/18/2023'
+name: 'Kate'city: 'Moscow'date: '02/18/2023'
 ``` 
 
-Такая модель полезна для словарей и механизмов автозамены (Если встретилось слово **А**, замени его на слово **В**.
+This model is used for dictionaries and autocorrect tools (If you find the **А** word, replace it with the **В** word).
 
-2. *Колонки*. Здесь, как и в SQL, работа идет с таблицами. Разница в том, что в SQL чтение идет по строкам, а в данной модели — по колонкам. (**Например**, если в такую базу занести список из 250 лучших фильмов с их названием, режиссером, годом выпуска и рейтингом, то все названия можно получить с помощью только 1 запроса и одного обращения к базе. В случае с SQL, таких обращений будет 250 — по одному на каждую строку).
+2. *Columns*. Here (same as with SQL), theu work with tables. The difference is that in SQL processing is performed by rows, and in this model — by columns. (**Example**: if you insert the list of top 250 films with their names, directors, years and raitings, you can get all their names with 1 query, requesting the database only once. Whereas, in case of SQL db, you need to run 250 queries — one for every row).
 
 ![Column database example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Column%20database%20example.png)
 
