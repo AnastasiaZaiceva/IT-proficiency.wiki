@@ -107,21 +107,21 @@ This structure is used for dictionaries and autocorrect tools (If you find the *
  - Grapth — non-linear data structure (one node can be connected to another in any possible way).  
 ![NoSQL database examples](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/NoSQL%20database%20examples.png)  
 
-4. *Документы*. Хранение данных в более свободном, чем SQL, формате (не зависим от заранее определенных атрибутов, в каждом документе можем добавлять любые, вне зависимости от другого документа). 
+4. *Files*. Collecting data in a less restricted than SQL way (doesn't depend on particular attributes; you can add any attributes to a document regardless the other document). 
 
-✔️ **Например**
+✔️ **Example**
 
 ```
-name: Миша
+name: John
 age: 35
-city: Брянск
-job: официант
+city: London
+job: waiter
 
-<name>Женя</name> 
-живет в <city>Москве</city> 
-и работает <job>директором</job>
+<name>Lily</name> 
+lives in <city>Barcelona</city> 
+and works as <job>salesperson</job>
 
-Родион.City = Киров
+Rodion.City = Volnus
 Rodion.Hobby = dance
 ```
 
