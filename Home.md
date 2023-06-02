@@ -87,9 +87,9 @@ SQL Database is used when safety and reliability are prioritized over high-speed
 
 > ❗ **Important:** Non-relational DBs don't support SQL queries. Every NoSQL DB has its own ways of data processing; there is no common way to do it for all NoSQL DBs.
 
-There may not be tables in NoSQL DBs, instead — their own data models, each of them is suitable for a certain purpose (universal model doesn't exist).
+There may not be tables in NoSQL DBs, instead — their own data structures, each of them is suitable for a certain purpose (universal data sturcture doesn't exist).
 
-**The most common models**:
+**The most common data structures**:
 1. *Key — value*. Each record has the field name and its value. 
 
 ✔️ **Example**
@@ -97,14 +97,14 @@ There may not be tables in NoSQL DBs, instead — their own data models, each of
 name: 'Kate'city: 'Moscow'date: '02/18/2023'
 ``` 
 
-This model is used for dictionaries and autocorrect tools (If you find the **А** word, replace it with the **В** word).
+This structure is used for dictionaries and autocorrect tools (If you find the **А** word, replace it with the **В** word).
 
-2. *Columns*. Here (same as with SQL), theu work with tables. The difference is that in SQL processing is performed by rows, and in this model — by columns. (**Example**: if you insert the list of top 250 films with their names, directors, years and raitings, you can get all their names with 1 query, requesting the database only once. Whereas, in case of SQL db, you need to run 250 queries — one for every row).
+2. *Columns*. Here (same as with SQL), they work with tables. The difference is that in SQL processing is performed by rows, and in this sturcture — by columns. (**Example**: if you insert the list of top 250 films with their names, directors, years and raitings, you can get all their names with 1 query, requesting the database only once. Whereas, in case of SQL db, you need to run 250 queries — one for every row).
 ![Column database example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Column%20database%20example.png)
 
-3. *Графы/Дерево*. 
- - Дерево — хранение данных по системе "родитель — отпрыски"(может быть несколько отпрысков, но только один родитель). В деревьях удобно хранить данные для поисковых алгоритмов; так хранятся файлы на компьютере. Частный случай графа.
- - Графы — хаотично связанные между собой данные (один кусок данных может быть связан с другим куском в любом количестве и любом направлении).  
+3. *Grapth/Three*. 
+ - Tree — collection of objects represented in the "parent — children" system (a tree can have multiple children nodes, but one and only parent node). This model is used for collecting searching algorithms (computer files are arranges in this way). Grapth's special case.
+ - Grapth — non-linear data structure (one node can be connected to another in any possible way).  
 ![NoSQL database examples](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/NoSQL%20database%20examples.png)  
 
 4. *Документы*. Хранение данных в более свободном, чем SQL, формате (не зависим от заранее определенных атрибутов, в каждом документе можем добавлять любые, вне зависимости от другого документа). 
