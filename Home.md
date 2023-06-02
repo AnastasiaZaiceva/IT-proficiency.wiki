@@ -125,34 +125,33 @@ Rodion.City = Volnus
 Rodion.Hobby = dance
 ```
 
-Каждый из этих записей — 3 отдельных документа про Мишу, Женю и Родиона. При необходимости, БД может понять, где какая информация находится. Если мы спросим "hobby", БД просмотрит все документы и найдет в них информацию по хобби. Так как это есть только в третьем документе, то именно его БД нам и вернет.
+Each of these records — 3 standalone docs on John, Lily, and Rodion. If needed, a db can analyze the data inside each doc. If we request "hobby", the db will analyze all the docs and find the data on hobbies there. As the required info exists in the 3rd doc only, this doc will be the result. 
 
-🔒 **Надежность и безопасность**
+🔒 **Safety and reliability**
 
-NoSQL БД предлагают высокую скорость работы с данными, однако ответственность за безопасность и надежность ложится на человека (нужно отдельно следить за решением конфликтов и надежностью).
+NoSQL DBs provide high-speed data operation, but it's a dedicated person who's in charge of the data safety and reliablity (they have to monitor the conflicts resolving and reliablity). 
+👍 **Usage**
 
-👍 **Применение**
+NoSQL DBs are used when speed, scalability, and high power are top priorities.
 
-NoSQL БД используются в случаях, когда приоритетными факторами являются скорость масштаб и большая мощность.
+## **Data types** 
 
-## **Типы данных** (Data types)
+Here, data types relevant for the PostrgeSQL DBMSВ are described. 
 
-В данном случае будут рассматриваться типы данных, релевантные для PostrgeSQL СУБД.
+**Numeric data types**
 
-**Числовые типы данных**
-
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
-| *serial* | автоинкрементирующиеся числовые значения от 1 до 2147483647. Используется для id |
-| *smallserial* | автоинкрементриующиеся числовые значения от 1 до 32676. Используется для небольших чисел |
-| *bigserial* | автоинкрементирующиеся числовые значения от 1 до 9223372036854775807. Используется для больших чисел |
-| *smallint* | числа от -32768 до 32767 |
-| *integer* | числа от -2147483648 до 2147483647 |
-| *bigint* | числа от -9223372036854775808 до 9223372036854775807 |
-| *numeric*| числа с фиксированной точностью, которые могут иметь до 31072 знаков в целой части и до 16383 знаков после запятой. Принимает два параметра — precision и scale: numeric(precision, scale). Параметр precision указывает на максимальное количество цифр, которые может хранить число. Параметр scale — это максимальное количество цифр, которые может содержать число после запятой (должно находиться в диапазоне от 0 до значения параметра precision. По умолчанию оно равно 0). **Например**, для числа 23.5141 *precision* равно 6, а *scale* — 4 |
-| *decimal*| числа с фиксированной точностью, которые могут иметь до 131072 знаков в целой части и до 16383 знаков в дробной части. То же самое, что и *numeric* |
-| *real* | числа с плавающей точкой из диапазона от 1E-37 до 1E+37 |
-| *double precision* | числа с плавающей точкой из диапазона от 1E-307 до 1E+308 |
+| *serial* | autoincrementing integers from 1 to 2147483647. Used for id numeration |
+| *smallserial* | autoincrementing integers from 1 to 32676. Used for small integers |
+| *bigserial* | autoincrementing integers from 1 to 9223372036854775807. Used for large integers |
+| *smallint* | small-range integers from -32768 to 32767 |
+| *integer* | typical choice for integer from -2147483648 to 2147483647 |
+| *bigint* | large-range integer from -9223372036854775808 to 9223372036854775807 |
+| *numeric*| integers of user-specified precision up to 31072 digits befor the decimal point and up to 16383 difits after the decimal point. It is especially recommended for storing monetary amounts and other quantities where exactness is required. Consists of the 2 parameters — precision and scale: numeric(precision, scale). precision — number of digits to both sides of the decimal point; scale — count of decimal digits in the fractional part (must be withing a range from 0 to the precision value. Default: 0). **Example**, the number 23.5141 has a *precision* of 6, and a *scale* of 4 |
+| *decimal*| integers of user-specified precision up to 131072 digits before the decimal point and up to 16383 digits after the decimal point. знаков в дробной части. Same as *numeric* |
+| *real* | variable precision digitsin the range from 1E-37 to 1E+37 |
+| *double precision* | variable precision digitsin the range from 1E-307 to 1E+308 |
 
 **Типы для работы с денежными единицами**
 
