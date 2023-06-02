@@ -100,7 +100,6 @@ name: 'Kate'city: 'Moscow'date: '02/18/2023'
 This model is used for dictionaries and autocorrect tools (If you find the **А** word, replace it with the **В** word).
 
 2. *Columns*. Here (same as with SQL), theu work with tables. The difference is that in SQL processing is performed by rows, and in this model — by columns. (**Example**: if you insert the list of top 250 films with their names, directors, years and raitings, you can get all their names with 1 query, requesting the database only once. Whereas, in case of SQL db, you need to run 250 queries — one for every row).
-
 ![Column database example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Column%20database%20example.png)
 
 3. *Графы/Дерево*. 
