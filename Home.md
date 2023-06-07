@@ -130,6 +130,7 @@ Each of these records — 3 standalone docs on John, Lily, and Rodion. If needed
 🔒 **Safety and reliability**
 
 NoSQL DBs provide high-speed data operation, but it's a dedicated person who's in charge of the data safety and reliablity (they have to monitor the conflicts resolving and reliablity). 
+
 👍 **Usage**
 
 NoSQL DBs are used when speed, scalability, and high power are top priorities.
