@@ -155,21 +155,21 @@ Here, data types relevant for the PostrgeSQL DBMSВ are described.
 
 **Monetary data types**
 
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
 | *money* | currency amount from -92233720368547758.08 to 92233720368547758.07 |
 
-**Символьные типы**
+**Character types**
 
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
-| *character(n)* | фиксированное количество символов. С помощью параметра задается максимальное количество символов в строке |
-| *character varying(n)* | строка из переменной длины. С помощью параметра задается максимальное количество символов в строке |
-| *text* | текст произвольной длины |
+| *character(n)* | fixed-length; can store strings up to n characters (not bytes) in length |
+| *character varying(n)* | variable-length with limit; can store strings up to n characters (not bytes) in length |
+| *text* | text of variable unlimited length |
 
-**Типы для работы с датами и временем**
+**Date/Time types**
 
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
 | *timestamp* | дата и время. Для дат самое нижнее значение — 4713 г до н.э., самое верхнее значение — 294276 г н.э. |
 | *timestamp with time zone* | timestamp + информация о часовом поясе |
