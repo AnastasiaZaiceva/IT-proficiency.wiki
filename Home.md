@@ -172,36 +172,36 @@ Here, data types relevant for the PostrgeSQL DBMSВ are described.
 
 | **Name** | **Description** |
 | :---         | :---         |
-| *timestamp* | дата и время. Для дат самое нижнее значение — 4713 г до н.э., самое верхнее значение — 294276 г н.э. |
-| *timestamp with time zone* | timestamp + информация о часовом поясе |
-| *date*| дата от 4713 г. до н.э. до 5874897 г н.э |
-| *time* | время с точностью до 1 микросекунды без часового пояса. Значения от 00:00:00 до 24:00:00 |
-| *time with time zone* | время с точностью до 1 микросекунды с часовым поясом. Значения от 00:00:00+1459 до 24:00:00-1459 |
-| *interval* | временной интервал |
+| *timestamp* | both date and time (no time zone) from 4713 BC up to 294276 AD with 1 microsec resolution |
+| *timestamp with time zone* | timestamp + timezone |
+| *date*| date (no time of day) from 4713 BC up to 5874897 AD with 1 day resolution |
+| *time* | time of day (no date) from 00:00:00 up to 24:00:00 with 1 microsec resolution |
+| *time with time zone* | time of day (no date), with time zone from 00:00:00+1459 up to 24:00:00-1459 with 1 microsec resolution |
+| *interval* | time interval |
 
-**Логический тип**
+**Boolean type**
 
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
 | *boolean* | true / false |
 
-**Типы для интернет-адресов**
+**Network address types**
 
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
-| *cidr* | интернет-адрес в формате IPv4 и IPv6. Например, 192.168.0.1 |
-| *inet* | интернет-адрес в формате cidr/y, где cidr это адрес в формате IPv4 или IPv6, а /y - количество бит в адресе |
-| *macaddr* | MAC-адрес |
-| *macaddr8* | MAC-адрес в формате EUI-64 |
+| *cidr* | network address of IPv4 and IPv6 formats. For example, 192.168.0.1 |
+| *inet* | network address of the cidr/y format, where /y - bytes count in the address |
+| *macaddr* | MAC addresses |
+| *macaddr8* | MAC addresses (EUI-64 format) |
 
-**Геометрические типы**
+**Geometric types**
 
-| **Название** | **Описание** |
+| **Name** | **Description** |
 | :---         | :---         |
-| *point* | точка на плоскости в формате (x,y) |
-| *line* | линия неопределенной длины в формате {A,B,C} |
-| *lseg* | отрезок в формате ((x1,y1),(x2,y2)) |
-| *box* | прямоугольник в формате ((x1,y1),(x2,y2)) |
-| *path* | многоугольник в формате ((x1,y1),...) или открытый путь в формате [(x1,y1),...] |
-| *polygon* | многоугольник в формате ((x1,y1),...) |
-| *circle* | окружность в формате <(x,y),r> |
+| *point* | point on a plane represented as (x,y) |
+| *line* | infinite line represented as {A,B,C} |
+| *lseg* | finite line segmentотрезок represented as ((x1,y1),(x2,y2)) |
+| *box* | rectangular box represented as ((x1,y1),(x2,y2)) |
+| *path* | closed path (similar to polygon) represented as ((x1,y1),...) or open path represented as [(x1,y1),...] |
+| *polygon* | polygon represented as ((x1,y1),...) |
+| *circle* | circle represented as <(x,y),r> (center point and radius) |
