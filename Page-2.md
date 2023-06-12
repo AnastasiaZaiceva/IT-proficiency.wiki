@@ -22,8 +22,9 @@ Select only unique (nonrepeatable) user cities
 ```SQL
 SELECT DISTINCT city
 FROM users;
-
+```
 Select count of different countries
+```SQL
 SELECT COUNT(DISTINCT Country)
 FROM users;
 ```
