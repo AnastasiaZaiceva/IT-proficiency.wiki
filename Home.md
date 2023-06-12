@@ -34,6 +34,7 @@ Below the basic concepts of relational DB are shown
 SQL statements/commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
 
 **The statements are mainly categorized into five categories:** 
+![Main SQL types](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Main%20SQL%20types.png)
  
 1. **DDL** (Data Definition Language) — works with whole tables and are used to modify or alter the structure of the database. 
    - `CREATE` — to create a table. 
@@ -62,7 +63,7 @@ Command examples:
   - `SAVE TRANSACTION` — intermediate savepoint within a ransaction to which a current transaction can be rolled back. 
   - `SAVEPOINT` — used to temporarily save a transaction so that you can rollback to that point whenever necessary 
 
-See more about SQL operator and statements [in this article](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/Page-2#sql-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B-statements).
+See more about SQL operators and statements [in this article](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/Page-2#sql-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B-statements).
 
 🔒 **Safety and reliability**
 
