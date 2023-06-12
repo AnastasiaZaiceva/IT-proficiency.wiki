@@ -33,7 +33,7 @@ Below the basic concepts of relational DB are shown
 
 SQL statements/commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
 
-**The statements are mainly categorized into five categories:** 
+**The statements are mainly categorized into four categories:** 
 ![Main SQL types](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Main%20SQL%20types.png)
  
 1. **DDL** (Data Definition Language) — works with whole tables and are used to modify or alter the structure of the database. 
