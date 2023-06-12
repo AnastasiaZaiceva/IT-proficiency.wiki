@@ -7,7 +7,7 @@
 
 ## **Main statements**
 
-1. `SELECT` and `FROM` – определяет, какие столбцы с данными необходимо отобразить в результатах. При выборе нескольких параметров, они указываются через запятую и пробел. Лучше каждый оператор писать в отдельной строке.
+1. `SELECT` and `FROM` – used to select data from a database. To select multiple fields, separate them with comma and space, but better put each field in a separate line.  
 
 ```SQL
 SELECT FirstName 
@@ -16,19 +16,19 @@ FROM superheroes;
 SELECT FirstName, Age 
 FROM superheroes;
 ```
-✍️ `DISTINCT` – используется вместе с `SELECT` для получения только *unique* записей.
+✍️ `DISTINCT` – used to return only *unique* values. Used together with `SELECT`.
 
 ```SQL
-Получить выборку уникальных (неповторяющихся) городов пользователей.
+Select only unique (nonrepeatable) user cities
 SELECT DISTINCT city
 FROM users;
 
-Получить количество уникальных стран
+Select count of different countries
 SELECT COUNT(DISTINCT Country)
 FROM users;
 ```
 
-✍️ `LIMIT` – используется для ограничения выборки (Например, в результате вернулось 200 строк, а нам нужны первые 10).
+✍️ `LIMIT` – used to select a limited number of records (For example, 200 records are returned, but first 10 are only needed). 
 
 ```SQL
 SELECT DISTINCT Profession
@@ -37,9 +37,9 @@ LIMIT 5;
 ```
 ![statement example](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/SELECT%20DISTINCT...FROM...LIMIT%20statement.png)
 
-2. `WHERE` – оператор, который фильтрует только те данные, которые удовлетворяют установленному выше условию. Ставится после `FROM`. 
+2. `WHERE` – clause is used to filter records (used to extract only those records that fulfill a specified condition). Is put after `FROM`. 
 
-> ✔️ **Пример:** из таблицы superheroes нужно выбрать только женских персонажей
+> ✔️ **Example:** select only female characters from the superheroes table
 
 ```SQL
 SELECT *
@@ -47,20 +47,20 @@ FROM heroes
 WHERE gender = 'Female Characters';
 ```
 
-**Таблица операторов сравнения для** `WHERE`
+**Operators with** `WHERE`
 
-| **Оператор** | **Значение** |
+| **Operator** | **Value** |
 | :---         | :---         |
-| = | Равно |
-| != | Неравно |
-| > | Больше |
-| >= | Больше или равно |
-| < | Меньше |
-| <= | Меньше или равно |
-| BETWEEN ... AND | Значение находится в указанном диапазоне (*включительно*) |
-| IN | Значение входит в список (замена OR)|
-| LIKE | Проверка строки на соответствие шаблону |
-| NOT IN | Исключающий фильтр |
+| = | Equal |
+| != | Not equal |
+| > | Greater than |
+| >= | Greater than or equal |
+| < | Less |
+| <= | Less than or equal |
+| BETWEEN ... AND | Value is between a certain range (*included*) |
+| IN | Value is within a list (shorthand for multiple OR)|
+| LIKE | Search for a pattern |
+| NOT IN | Exlcuding IN |
 
 ```SQL                                                
 SELECT *                                                 
@@ -72,23 +72,23 @@ FROM superheroes
 WHERE gender = 'Female Character' 
                 AND hair IN ('Ginger', 'Red');
 
-Запрос цвета волос, в названии которого есть Blond
+Select hair color, which name includes Blond
 SELECT *
 FROM superheroes
 WHERE hair LIKE '%BLOND%';
 
-Запрос покупателей проживающих либо в Германии, либо во Франции, либо в Швеции
+Select clients living in Germany, in France, or in Sweden
 SELECT *
 FROM customers
 WHERE Country IN ('Germany', 'France', 'Sweden');
 ```
 
-3. `ORDER BY` – фильтр, который задает, в каком порядке строки будут извлечены из таблицы. Ставится после `FROM` И `WHERE`.
+3. `ORDER BY` – keyword used to sort the result-set in ascending or descending order. Is put after `FROM` and `WHERE`.
 
-> ✔️ **Пример**
+> ✔️ **Example**
 
 ```SQL
-Фильтрация данных по столбцу year (от раннего к позднему)
+Sort data by the YEAR column (in ascending order от)
 SELECT *
 FROM superheroes
 ORDER BY year;
@@ -98,7 +98,7 @@ FROM superheroes
 WHERE gender = 'Female Characters' 
 ORDER BY popularity DESC;
 
-Фильтрация с указанием лимита (топ 5 героинь-злодеек)
+Sort and limit data (top 5 female bad characters)
 SELECT *
 FROM superheroes
 WHERE gender = 'Female Character'
@@ -106,12 +106,12 @@ WHERE gender = 'Female Character'
 ORDER BY popularity DESC
 LIMIT 5;
 ```
-> ❗ **ВАЖНО:** В SQL используется 2 вида сортировки:
-  - ASC (ascending) – сортировка по возрастанию. Применяется **по умолчанию**.
-  - DESC (descending) – сортировка по убыванию.
+> ❗ **IMPORTANT:** You can use 2 sorting types:
+  - ASC – ascending order. Used **by default**.
+  - DESC – descending order.
 
  ```SQL
-Сортировка по популярности героев
+Sort heroes by their poplularity
 SELECT *
 FROM superheroes
 ORDER BY popularity DESC;
