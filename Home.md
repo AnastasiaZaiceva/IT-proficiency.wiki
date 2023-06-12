@@ -28,36 +28,35 @@ Below the basic concepts of relational DB are shown
 ![Main components](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Table%20structure%20example.png)
 
 ```
- SQL (Structured Query Language) — query language that is used to get the required inmormation from a database. 
+ SQL (Structured Query Language) — query language that is used to get the required inmormation from a database. SQL commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
 ```
-
-**SQL-operators** ЭТО ДРУГОЕ ПОГУГЛИТЬ!!!!— слова/символы, которые используются для выполнения конкретных операций с данными в БД. (Например, чтобы выбрать только пиццы с пармезаном, нужно использовать оператор `SELECT`).
-### SQL-операторы
-**SQL commands** 
-1. **DDL** (Data Definition Language) — works with whole tables. 
+**The commands are mainly categorized into five categories:** 
+ 
+1. **DDL** (Data Definition Language) — works with whole tables and are used to modify or alter the structure of the database. 
    - `CREATE` — to create a table. 
    - `ALTER` — to change a table. 
    - `DROP` — to delete a table. 
-2. **DML** (Data Manipulation Language) — works with tables content (rows, attributes, values). *For example*, to delete a quit employee information. 
+2. **DML** (Data Manipulation Language) — works with tables content (performs operations like storing data in database tables, modifying and deleting existing rows, retrieving data, or updating data). *For example*, to delete a quit employee information. 
    - `SELECT` — to select data matching a condition. 
    - `INSERT` — to add new data. 
    - `UPDATE` — to update existing data.
    - `DELETE` — to delete data. 
-3. **DCL** (Data Control Language) — controls user access to data (provides/restricts the access). *For example*, share the access to the database with a newly-hired employee; revoke access to the database for an employee moved to another department. 
+3. **DCL** (Data Control Language) — controls user access to data (giving and withdrawing database access from the user). *For example*, share the access to the database with a newly-hired employee; revoke access to the database for an employee moved to another department. 
    - `GRANT` — to provide access to a database. 
    - `REVOKE` — to revoke already granted access to a database. 
    - `DENY` — to deny access to a database. *Has a higher priority than `GRANT`
-4. **TCL** (Transaction Control Language) — manages/controls transactions. 
+4. **TCL** (Transaction Control Language) — used to control the execution of a transaction. 
 > *Transaction* — sequence of multiple operations performed one by one. 
-As soon as all operations have been completed, the transaction is considered to be completed successfully. If an error occurs at any stage, a transaction is rolled back and all thr previously completed orderations are cancelled.  
+Transactions group a set of tasks into a single execution unit. Each transaction begins with a specific task and ends when all the tasks in the group successfully complete. If any of the tasks fail, the transaction fails. Therefore, a transaction has only two results: success or failure. If an error occurs at any stage, a transaction is rolled back and all thr previously completed orderations are cancelled.  
 
 > ✔️ **Example:** online payment. Bank asks you to enter your name and the amount of money —> to confirm the operation —> to enter 3DS code. You can cancel the transaction at any stage, and transaction will be rolled back. 
 
 Command examples:
-  - `BEGIN TRANSACTION` — to start a transaction.
-  - `COMMIT TRANSACTION` — to change operations within a transaction (go to the next operation).
-  - `ROLLBACK TRANSACTION` — to rollback a transaction. 
+  - `BEGIN TRANSACTION` — to open a transaction.
+  - `COMMIT TRANSACTION` — to save all the transactions in the DB (go to the next operation).
+  - `ROLLBACK TRANSACTION` — to rollback a transaction in case of any error occurs. 
   - `SAVE TRANSACTION` — intermediate savepoint within a ransaction to which a current transaction can be rolled back. 
+  - `SAVEPOINT` — used to temporarily save a transaction so that you can rollback to that point whenever necessary 
 
 See more about SQL operator and statements [in this article](https://github.com/AnastasiaZaiceva/IT-proficiency/wiki/Page-2#sql-%D0%BE%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80%D1%8B-%D0%B8-%D0%B7%D0%B0%D0%BF%D1%80%D0%BE%D1%81%D1%8B-statements).
 
