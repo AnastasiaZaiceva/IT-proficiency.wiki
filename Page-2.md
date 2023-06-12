@@ -141,6 +141,9 @@ Sometimes, records from the 1st table don't have matched records from the 2nd ta
   - `LEFT JOIN` – returns all records from the left table, and the matched records from the right table
   - `RIGHT JOIN` – returns all records from the right table, and the matched records from the left table
   - `FULL JOIN` – returns all records when there is a match in either left or right table (putting NULL for unmatched records)
+Types of JOINs are visualized below:
+
+![Types of joins](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Types%20of%20JOIN's.png)
 
 5. `GROUP BY` – используется для группировки записей.
 
