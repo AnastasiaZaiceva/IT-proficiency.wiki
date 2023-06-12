@@ -18,8 +18,9 @@ FROM superheroes;
 ```
 ✍️ `DISTINCT` – used to return only *unique* values. Used together with `SELECT`.
 
-```SQL
 Select only unique (nonrepeatable) user cities
+
+```SQL
 SELECT DISTINCT city
 FROM users;
 
