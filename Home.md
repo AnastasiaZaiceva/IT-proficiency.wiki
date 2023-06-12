@@ -28,8 +28,10 @@ Below the basic concepts of relational DB are shown
 ![Main components](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Table%20structure%20example.png)
 
 ```
- SQL (Structured Query Language) — query language that is used to get the required inmormation from a database. SQL commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
+ SQL (Structured Query Language) — query language that is used to get the required inmormation from a database.
 ```
+
+SQL commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
 **The commands are mainly categorized into five categories:** 
  
 1. **DDL** (Data Definition Language) — works with whole tables and are used to modify or alter the structure of the database. 
@@ -47,6 +49,7 @@ Below the basic concepts of relational DB are shown
    - `DENY` — to deny access to a database. *Has a higher priority than `GRANT`
 4. **TCL** (Transaction Control Language) — used to control the execution of a transaction. 
 > *Transaction* — sequence of multiple operations performed one by one. 
+
 Transactions group a set of tasks into a single execution unit. Each transaction begins with a specific task and ends when all the tasks in the group successfully complete. If any of the tasks fail, the transaction fails. Therefore, a transaction has only two results: success or failure. If an error occurs at any stage, a transaction is rolled back and all thr previously completed orderations are cancelled.  
 
 > ✔️ **Example:** online payment. Bank asks you to enter your name and the amount of money —> to confirm the operation —> to enter 3DS code. You can cancel the transaction at any stage, and transaction will be rolled back. 
