@@ -146,9 +146,9 @@ Types of JOINs are visualized below:
 
 ![Types of joins](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/Types%20of%20JOIN's.png)
 
-5. `GROUP BY` – используется для группировки записей.
+5. `GROUP BY` – groups rows that have the same values into summary rows, like "find the number of customers in each country"
 
-> ✔️ **Например**, у библиотеки есть своя база данных с таблицей "Книга в пользовании" (BookInUse). Нам нужно вывести количество выданных книг каждого автора (1) и количество книг, выданных каждому пользователю (2).
+> ✔️ **For example**, the library has its own database with the table named "BookIUse". We nned to find out the total count of books in use per author (1st query) and count of books given to each user (2nd query).
 
 ```SQL
 SELECT author, COUNT (*) AS InUse  
@@ -160,13 +160,15 @@ FROM BookInUse
 GROUP BY user_id;
 ```
 
-Результаты данных запросов представлены ниже
+Result-set of each query is presented below
 
 ![GROUP BY](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/GROUP%20BY%20operator.png)
 
-6. `HAVING` – условие для фильтрации групповых результатов (оно применяется после `GROUP BY`).
+6. `HAVING` – clause used because `WHERE` can't be used with aggregate functions (added after  `GROUP BY`). 
 
-> ✔️ **Например**, в таблице superheroes, нужно выбрать цвет волос женских персонажей, который встречается больше 10 раз.
+> Aggregate function performs a calculation on a set of values, and returns a single value. 
+
+> ✔️ **Example**, in the superheroes table, you need to select female characters' hair color which occurs more than 10 times. 
 
 ```SQL
 SELECT hair 
@@ -176,13 +178,13 @@ GROUP BY hair
 HAVING COUNT (*) > 10;
 ```
 
-7. `INSERT INTO` – вставка новых данных в таблицу БД.
+7. `INSERT INTO` – used to insert new records in a table.
 
 ```SQL
 INSERT INTO superheroes (name, popularity, universe)
 VALUES ('Spider Man', 4043, 'Marvel');
 
-Если нужно вставить новые данные во все колонки
+If you need to insert new data in all the columns 
 INSERT INTO superheroes
 VALUES (hey, hey);
 ```
