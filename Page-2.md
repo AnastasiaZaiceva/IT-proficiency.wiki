@@ -116,7 +116,7 @@ SELECT *
 FROM superheroes
 ORDER BY popularity DESC;
 ```
-4.`JOIN` – оператор, предназначенный для выбора данных из 2 таблиц и включение их в 1 результат.
+4.`JOIN` – clause used to combine rows from two or more tables, based on a related column between them.
 
 ```SQL
 SELECT column1, column2
@@ -124,11 +124,11 @@ FROM table1
 JOIN table2 ON column3 = column5;
 ```
 
-> ✔️ **Пример:** есть 2 таблицы: Cats (с именем кота и id магазина, в котором он продается) и Shops (с id магазина и его названием). Нам необходимо узнать, какие коты в каких магазинах продаются
+> ✔️ **Example:** there are 2 tables: Cats (with cat names and IDs of pet shops where once can buy these cats) and Shops (with Shop id and name). We'd like to find out what cats we can buy and in what shops.
 
 ![JOIN operator](https://github.com/AnastasiaZaiceva/IT-proficiency/blob/master/Media/JOIN%20operator.png)
 
-Таким образом, запрос будет выглядеть следующим образом:
+Thus, the query looks as follows:
 
 ```SQL
 SELECT name, shopname
@@ -136,11 +136,11 @@ FROM Cats
 JOIN Shops ON shop_id = id;
 ```
 
-Бывают случаи, когда для значений из первой таблицы не находится пары из второй, и наоборот. В таких случаях используются следующие виды JOIN`а
-  - `INNER JOIN` – покажет только те записи, для которых нашлись пары
-  - `LEFT JOIN` – выведет все записи первой таблицы, даже если такие записи отсутствуют во второй таблице (для ненайденных пар проставит значение NULL)
-  - `RIGHT JOIN` – наоборот
-  - `FULL JOIN` – выводит все записи из обеих таблиц (проставит NULL для строк без совпадений)
+Sometimes, records from the 1st table don't have matched records from the 2nd table and vice versa. In these cases, the following types of the JOINs are used: 
+  - `INNER JOIN` – returns records that have matching values in both tables
+  - `LEFT JOIN` – returns all records from the left table, and the matched records from the right table
+  - `RIGHT JOIN` – returns all records from the right table, and the matched records from the left table
+  - `FULL JOIN` – returns all records when there is a match in either left or right table (putting NULL for unmatched records)
 
 5. `GROUP BY` – используется для группировки записей.
 
