@@ -31,8 +31,9 @@ Below the basic concepts of relational DB are shown
  SQL (Structured Query Language) — query language that is used to get the required inmormation from a database.
 ```
 
-SQL commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
-**The commands are mainly categorized into five categories:** 
+SQL statements/commands are like instructions to a table. It is used to interact with the database with some operations. It is also used to perform specific tasks, functions, and queries of data. SQL can perform various tasks like creating a table, adding data to tables, dropping the table, modifying the table, set permission for users.
+
+**The statements are mainly categorized into five categories:** 
  
 1. **DDL** (Data Definition Language) — works with whole tables and are used to modify or alter the structure of the database. 
    - `CREATE` — to create a table. 
