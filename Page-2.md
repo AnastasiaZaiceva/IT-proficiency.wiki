@@ -73,13 +73,13 @@ FROM superheroes
 WHERE gender = 'Female Character' 
                 AND hair IN ('Ginger', 'Red');
 ```
-Select hair color, which name includes Blond
+Select hair color, which name includes Blond:
 ```SQL
 SELECT *
 FROM superheroes
 WHERE hair LIKE '%BLOND%';
 ```
-Select clients living in Germany, in France, or in Sweden
+Select clients living in Germany, in France, or in Sweden:
 ```SQL
 SELECT *
 FROM customers
@@ -90,18 +90,20 @@ WHERE Country IN ('Germany', 'France', 'Sweden');
 
 > ✔️ **Example**
 
+Sort data by the YEAR column (in ascending order):
 ```SQL
-Sort data by the YEAR column (in ascending order от)
 SELECT *
 FROM superheroes
 ORDER BY year;
-
+```
+```SQL
 SELECT *
 FROM superheroes
 WHERE gender = 'Female Characters' 
 ORDER BY popularity DESC;
-
-Sort and limit data (top 5 female bad characters)
+```
+Sort and limit data (top 5 female bad characters):
+```SQL
 SELECT *
 FROM superheroes
 WHERE gender = 'Female Character'
@@ -113,8 +115,8 @@ LIMIT 5;
   - ASC – ascending order. Used **by default**.
   - DESC – descending order.
 
- ```SQL
-Sort heroes by their poplularity
+Sort heroes by their poplularity:
+```SQL
 SELECT *
 FROM superheroes
 ORDER BY popularity DESC;
@@ -186,8 +188,9 @@ HAVING COUNT (*) > 10;
 ```SQL
 INSERT INTO superheroes (name, popularity, universe)
 VALUES ('Spider Man', 4043, 'Marvel');
-
-If you need to insert new data in all the columns 
+```
+If you need to insert new data in all the columns:
+```SQL 
 INSERT INTO superheroes
 VALUES (hey, hey);
 ```
