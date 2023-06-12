@@ -18,12 +18,12 @@ FROM superheroes;
 ```
 ✍️ `DISTINCT` – used to return only *unique* values. Used together with `SELECT`.
 
-Select only unique (nonrepeatable) user cities
+Select only unique (nonrepeatable) user cities:
 ```SQL
 SELECT DISTINCT city
 FROM users;
 ```
-Select count of different countries
+Select count of different countries:
 ```SQL
 SELECT COUNT(DISTINCT Country)
 FROM users;
@@ -72,13 +72,15 @@ SELECT FirstName
 FROM superheroes
 WHERE gender = 'Female Character' 
                 AND hair IN ('Ginger', 'Red');
-
+```
 Select hair color, which name includes Blond
+```SQL
 SELECT *
 FROM superheroes
 WHERE hair LIKE '%BLOND%';
-
+```
 Select clients living in Germany, in France, or in Sweden
+```SQL
 SELECT *
 FROM customers
 WHERE Country IN ('Germany', 'France', 'Sweden');
