@@ -2,7 +2,7 @@
 
 **SQL statements** – symbols and words used to make required queries (For example, select particular data from a large database). 
 
-> ❗ **IMOIRTANT:** Don't forget to use ";" after every query!
+> ❗ **IMPORTANT:** Don't forget to use ";" after every query!
 * Write dates as follows: '2020-12-01' or #12/01/2020#
 
 ## **Main statements**
