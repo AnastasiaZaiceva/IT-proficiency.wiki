@@ -154,7 +154,7 @@ Here, data types relevant for the PostrgeSQL DBMSВ are described.
 | *integer* | typical choice for integer from -2147483648 to 2147483647 |
 | *bigint* | large-range integer from -9223372036854775808 to 9223372036854775807 |
 | *numeric*| integers of user-specified precision up to 31072 digits befor the decimal point and up to 16383 difits after the decimal point. It is especially recommended for storing monetary amounts and other quantities where exactness is required. Consists of the 2 parameters — precision and scale: numeric(precision, scale). precision — number of digits to both sides of the decimal point; scale — count of decimal digits in the fractional part (must be withing a range from 0 to the precision value. Default: 0). **Example**, the number 23.5141 has a *precision* of 6, and a *scale* of 4 |
-| *decimal*| integers of user-specified precision up to 131072 digits before the decimal point and up to 16383 digits after the decimal point. знаков в дробной части. Same as *numeric* |
+| *decimal*| integers of user-specified precision up to 131072 digits before the decimal point and up to 16383 digits after the decimal point. Same as *numeric* |
 | *real* | variable precision digitsin the range from 1E-37 to 1E+37 |
 | *double precision* | variable precision digitsin the range from 1E-307 to 1E+308 |
 
